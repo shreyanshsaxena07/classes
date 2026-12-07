@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pointer's Classes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="top">
+    <a href="#home" class="logo">Pointer's <span>Classes</span></a>
+    <button id="menu-btn">☰</button>
+    <nav id="nav">
+      <a href="#courses">Courses</a>
+      <a href="#why">Why us</a>
+      <a href="#teachers">Teachers</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-btn">Free demo</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <div class="hero-text">
+      <p class="tag">Class 8 to 12 | JEE | NEET</p>
+      <h1>Point at your doubt,<br>we'll <span>clear it.</span></h1>
+      <p>Small batches, daily doubt classes and teachers who know your name. Come and try a class for free.</p>
+      <a href="#contact" class="btn">Book free demo</a>
+      <a href="#courses" class="btn btn-line">See courses</a>
+    </div>
+    <div class="hero-card">
+      <p>Next batch starts</p>
+      <h3>4 January</h3>
+      <div class="bar"><div></div></div>
+      <p class="small">24 of 30 seats already taken</p>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div><h2 data-num="1200">0</h2><p>Students</p></div>
+    <div><h2 data-num="15">0</h2><p>Teachers</p></div>
+    <div><h2 data-num="92">0</h2><p>% got 80+</p></div>
+    <div><h2 data-num="8">0</h2><p>Years</p></div>
+  </div>
+
+  <section id="courses">
+    <h2 class="title">Our courses</h2>
+    <div class="tabs">
+      <button class="tab active" data-type="school">Class 8-10</button>
+      <button class="tab" data-type="senior">Class 11-12</button>
+      <button class="tab" data-type="comp">JEE / NEET</button>
+    </div>
+    <div class="row" id="cards"></div>
+  </section>
+
+  <section id="why" class="light">
+    <h2 class="title">Why Pointer's?</h2>
+    <div class="row">
+      <div class="why"><span>👥</span><h3>Small batches</h3><p>Only 30 students, so you never get lost in the crowd.</p></div>
+      <div class="why"><span>❓</span><h3>Daily doubts</h3><p>Doubt class every day at 5 PM. No waiting for next week.</p></div>
+      <div class="why"><span>📝</span><h3>Sunday tests</h3><p>Weekly test and we go through your mistakes together.</p></div>
+      <div class="why"><span>📚</span><h3>Free notes</h3><p>Notes and practice sheets are included in the fees.</p></div>
+    </div>
+  </section>
+
+  <section id="teachers">
+    <h2 class="title">Our teachers</h2>
+    <div class="row">
+      <div class="teacher"><div class="pic">RS</div><h3>Rahul Sir</h3><p>Maths | 10 years</p></div>
+      <div class="teacher"><div class="pic">NM</div><h3>Neha Ma'am</h3><p>Physics | 8 years</p></div>
+      <div class="teacher"><div class="pic">AK</div><h3>Amit Sir</h3><p>Chemistry | 9 years</p></div>
+      <div class="teacher"><div class="pic">PS</div><h3>Priya Ma'am</h3><p>English | 6 years</p></div>
+    </div>
+  </section>
+
+  <section id="reviews" class="light">
+    <h2 class="title">What students say</h2>
+    <div class="review-box">
+      <p id="review-text"></p>
+      <h4 id="review-name"></h4>
+      <button id="prev">&lt;</button>
+      <button id="next">&gt;</button>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2 class="title">Questions</h2>
+    <div class="faq-list">
+      <div class="faq"><button class="q">Can I attend a demo class first?</button><p class="a">Yes, the first class is free. Fill the form below and we will call you.</p></div>
+      <div class="faq"><button class="q">What are the class timings?</button><p class="a">School batches run from 4 PM to 7 PM. Senior and JEE/NEET batches start at 6 AM or 3 PM.</p></div>
+      <div class="faq"><button class="q">Do you provide study material?</button><p class="a">Yes, notes and practice sheets are free for every student.</p></div>
+      <div class="faq"><button class="q">Can I pay the fees in parts?</button><p class="a">Yes, you can pay month by month. No big payment at the start.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="light">
+    <h2 class="title">Book your free demo</h2>
+    <form id="form">
+      <input type="text" id="name" placeholder="Your name">
+      <input type="text" id="phone" placeholder="Phone number">
+      <select id="course">
+        <option value="">Select class</option>
+        <option>Class 8-10</option>
+        <option>Class 11-12</option>
+        <option>JEE / NEET</option>
+      </select>
+      <button type="submit" class="btn">Send</button>
+      <p id="msg"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Pointer's Classes | Near City Mall, Ghaziabad | 98XXXXXX10</p>
+  </footer>
+
+  <a href="#top" id="up">↑</a>
+  <script src="script.js"></script>
+</body>
+</html>
